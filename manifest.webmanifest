@@ -1,0 +1,15 @@
+{
+  "name": "Soulmates",
+  "short_name": "Soulmates",
+  "id": "soulmates.win",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "soulmates_icon.png",
+        "sizes": "512x512"
+      }]
+}
